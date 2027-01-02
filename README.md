@@ -97,7 +97,7 @@ D1,My Drama,drama,2025,Romance Drama,40min,Urdu,A short tagline.,A short story s
 
 **Laiba Maqbool**
 Course: Data Structures and Algorithms
-University: (write your university name here)
+University: (University of Engineering and Technology, lahore)
 
 ## Disclaimer
 
