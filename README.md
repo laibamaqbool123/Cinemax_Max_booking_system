@@ -78,15 +78,17 @@ D1,My Drama,drama,2025,Romance Drama,40min,Urdu,A short tagline.,A short story s
 
 ## Screenshots
 
-Add your screenshots in a `screenshots/` folder and show them here:
-
 | Home | Details |
 |---|---|
-| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) |
+| ![Home](<img width="1365" height="702" alt="image" src="https://github.com/user-attachments/assets/7808cb32-8d89-4aa8-8faa-49e9c766d6ad" />
+) | ![Details](<img width="1365" height="712" alt="Screenshot 2026-12-28 155631" src="https://github.com/user-attachments/assets/2ca00626-aeb4-4f92-be10-36e23771b74a" />
+) |
 
-| Seat selection | Ticket |
+| Admin | Movies |
 |---|---|
-| ![Seats](screenshots/seats.png) | ![Ticket](screenshots/ticket.png) |
+| ![Dashboard](<img width="1359" height="692" alt="Screenshot 2027-01-02 153758" src="https://github.com/user-attachments/assets/a5626f1c-e018-4e9c-9704-52e50f808043" />
+) | ![Movies](<img width="1364" height="696" alt="Screenshot 2027-01-02 153932" src="https://github.com/user-attachments/assets/cbe57f58-929d-4e99-a846-f6b9c5c519eb" />
+) |
 
 ## Future Work
 
